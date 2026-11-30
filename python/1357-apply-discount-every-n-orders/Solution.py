@@ -10,7 +10,6 @@ class Cashier(object):
 
     def getBill(self, product, amount):
         self.luck_counter=self.luck_counter+1
-        print(self.luck_counter)
         payment=0
         for i in range(len(product)):
             product_id=product[i]
