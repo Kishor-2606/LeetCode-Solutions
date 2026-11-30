@@ -3,19 +3,19 @@ class Cashier(object):
     def __init__(self, n, discount, products, prices):
         self.lucky_n=n
         self.discount=discount
-        self.products=products
-        self.prices=prices
+        self.products={}
         self.luck_counter=0
+
+        for i in zip(products,prices):
+            self.products[i[0]]=i[1]
+
 
 
     def getBill(self, product, amount):
         self.luck_counter=self.luck_counter+1
         payment=0
         for i in range(len(product)):
-            product_id=product[i]
-            for j in range(len(self.products)):
-                if self.products[j]==product_id:
-                    payment+=float(amount[i]*(self.prices[j]))
+            payment+=float(amount[i]*(self.products[product[i]]))
         
         if self.luck_counter % self.lucky_n==0:
             payment=(payment-(payment*(float(self.discount)/100)))
