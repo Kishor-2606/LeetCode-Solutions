@@ -3,6 +3,6 @@
 - Difficulty: Medium
 - Tags: Array, Hash Table, Design
 - Language: python
-- Runtime: 1814 ms
-- Memory: 19.4 MB
+- Runtime: 56 ms
+- Memory: 19.2 MB
 - Problem: https://leetcode.com/problems/apply-discount-every-n-orders/
