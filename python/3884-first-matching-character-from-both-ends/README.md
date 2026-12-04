@@ -4,5 +4,5 @@
 - Tags: Two Pointers, String
 - Language: python
 - Runtime: 0 ms
-- Memory: 12.2 MB
+- Memory: 12 MB
 - Problem: https://leetcode.com/problems/first-matching-character-from-both-ends/
