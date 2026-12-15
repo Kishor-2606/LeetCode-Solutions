@@ -3,6 +3,6 @@
 - Difficulty: Easy
 - Tags: String
 - Language: python
-- Runtime: 1 ms
-- Memory: 11.9 MB
+- Runtime: 0 ms
+- Memory: 12.2 MB
 - Problem: https://leetcode.com/problems/replace-all-digits-with-characters/
