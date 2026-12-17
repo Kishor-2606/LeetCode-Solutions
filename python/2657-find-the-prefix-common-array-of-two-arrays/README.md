@@ -3,6 +3,6 @@
 - Difficulty: Medium
 - Tags: Array, Hash Table, Bit Manipulation
 - Language: python
-- Runtime: 12 ms
+- Runtime: 10 ms
 - Memory: 12.2 MB
 - Problem: https://leetcode.com/problems/find-the-prefix-common-array-of-two-arrays/
