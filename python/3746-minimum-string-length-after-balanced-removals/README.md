@@ -3,6 +3,6 @@
 - Difficulty: Medium
 - Tags: String, Stack, Counting
 - Language: python
-- Runtime: 45 ms
-- Memory: 12.7 MB
+- Runtime: 84 ms
+- Memory: 12.8 MB
 - Problem: https://leetcode.com/problems/minimum-string-length-after-balanced-removals/
