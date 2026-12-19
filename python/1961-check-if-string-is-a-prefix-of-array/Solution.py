@@ -3,7 +3,6 @@ class Solution(object):
         ss=""
         for i in words:
             ss=ss+i
-            if ss==s:
-                return True
+            if ss==s:return True
         return False
         
